@@ -1,0 +1,23 @@
+{
+  "count": {
+    "other_star_urls": 61,
+    "unique_other_star": 27,
+    "ROC_domain_urls": 4,
+    "unique_ROC": 2
+  },
+  "selected": [
+    {
+      "url": "https://olimprocrt.ru",
+      "source": "download_master.txt",
+      "group": "ROC",
+      "clues": []
+    },
+    {
+      "url": "https://olimprocrt.ru/",
+      "source": "download_master.txt",
+      "group": "ROC",
+      "clues": []
+    }
+  ],
+  "other_star_grade1": []
+}
